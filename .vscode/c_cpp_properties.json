@@ -1,0 +1,26 @@
+{
+    "configurations": [
+        {
+            "name": "GP2X Cross-Compile",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "/opt/toolchains/gp2x/devkitGP2X/include/**"
+            ],
+            "defines": [
+                "GP2X",
+                "ARM",
+                "_GNU_SOURCE"
+            ],
+            "compilerPath": "/opt/toolchains/gp2x/devkitGP2X/bin/arm-linux-gcc",
+            "cStandard": "c99",
+            "cppStandard": "c++98",
+            "intelliSenseMode": "linux-gcc-arm",
+            "configurationProvider": "ms-vscode.cmake-tools",
+            "compilerArgs": [
+                "-mcpu=arm920t",
+                "-mtune=arm920t"
+            ]
+        }
+    ],
+    "version": 4
+}

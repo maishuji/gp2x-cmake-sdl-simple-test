@@ -1,0 +1,41 @@
+{
+    "version": 3,
+    "configurePresets": [
+        {
+            "name": "gp2x-release",
+            "displayName": "GP2X Release Build",
+            "description": "Release build for GP2X using ARM cross-compiler",
+            "binaryDir": "${sourceDir}/build",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Release",
+                "CMAKE_TOOLCHAIN_FILE": "${sourceDir}/toolchains/gp2x_toolchains.cmake"
+            },
+            "generator": "Unix Makefiles"
+        },
+        {
+            "name": "gp2x-debug",
+            "displayName": "GP2X Debug Build", 
+            "description": "Debug build for GP2X using ARM cross-compiler",
+            "binaryDir": "${sourceDir}/build-debug",
+            "cacheVariables": {
+                "CMAKE_BUILD_TYPE": "Debug",
+                "CMAKE_TOOLCHAIN_FILE": "${sourceDir}/toolchains/gp2x_toolchains.cmake"
+            },
+            "generator": "Unix Makefiles"
+        }
+    ],
+    "buildPresets": [
+        {
+            "name": "gp2x-release-build",
+            "displayName": "Build GP2X Release",
+            "configurePreset": "gp2x-release",
+            "configuration": "Release"
+        },
+        {
+            "name": "gp2x-debug-build",
+            "displayName": "Build GP2X Debug",
+            "configurePreset": "gp2x-debug",
+            "configuration": "Debug"
+        }
+    ]
+}
